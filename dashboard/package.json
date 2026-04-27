@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:pages": "BASE_PATH=/HMO-EMPI/ npm run build",
+    "deploy": "bash scripts/deploy-pages.sh",
     "lint": "eslint .",
     "preview": "vite preview"
   },
